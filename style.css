@@ -185,3 +185,55 @@ footer {
     padding: 20px;             /* Comfortable padding around text */
     font-size: 14px;           /* Slightly smaller than body text */
 }
+
+/* ==========================================
+   MOBILE RESPONSIVE STYLES
+   Makes the website look good on phones
+   ========================================== */
+@media (max-width: 768px) {
+
+    /* Make nav stack vertically on mobile */
+    nav {
+        flex-direction: column;  /* Stacks logo and links vertically */
+        gap: 10px;               /* Space between logo and links */
+        text-align: center;      /* Centers everything */
+        padding: 15px;           /* Reduces padding on small screens */
+    }
+
+    /* Make nav links wrap on mobile */
+    nav ul {
+        flex-wrap: wrap;         /* Links wrap to next line */
+        justify-content: center; /* Centers the links */
+        gap: 10px;               /* Less gap on mobile */
+    }
+
+    /* Smaller hero text on mobile */
+    .hero h1 {
+        font-size: 28px;  /* Smaller heading fits mobile screen */
+    }
+
+    .hero p {
+        font-size: 14px;  /* Smaller text on mobile */
+    }
+
+    /* Cards take full width on mobile */
+    .card {
+        width: 90%;       /* Almost full width on mobile */
+    }
+
+    /* Fix card images on mobile */
+    .card img {
+        height: 200px;    /* Shorter image height on mobile */
+    }
+
+    /* Smaller section headings on mobile */
+    section h2 {
+        font-size: 24px;  /* Smaller heading on mobile */
+    }
+
+    /* Button fits mobile better */
+    .btn {
+        padding: 12px 20px;  /* Slightly smaller button */
+        font-size: 14px;     /* Smaller text */
+    }
+}
