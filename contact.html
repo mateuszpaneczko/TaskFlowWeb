@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- This is a reference for all pages to have a blueprint so i dont have to write more.-->
+<head>
+    <!-- Meta tags and stylesheet link -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Features</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation bar - same on every page -->
+    <nav>
+        <a href="index.html" class="logo">TaskFlow</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="howto.html">How To Use</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+      <!-- Page heading section -->
+
+
+    <!-- Contact section -->
+    <section>
+        <h2>Get In Touch with the TaskFlow Team!</h2>
+        <p>Have a question or feedback? Fill in the form below.</p>
+
+        <!-- Contact form -->
+        <form style="max-width: 500px; margin: 30px auto; text-align: left;">
+
+            <!-- Name field -->
+            <label for="name">Your Name</label><br>
+            <input type="text" id="name" name="name" 
+            placeholder="Enter your name"
+            style="width:100%; padding:10px; margin:10px 0 20px 0; border-radius:5px; border:1px solid #ccc;"><br>
+
+            <!-- Email field -->
+            <label for="email">Your Email</label><br>
+            <input type="email" id="email" name="email" 
+            placeholder="Enter your email"
+            style="width:100%; padding:10px; margin:10px 0 20px 0; border-radius:5px; border:1px solid #ccc;"><br>
+ <!-- Location field -->
+            <label for="country">Your Country</label><br>
+            <select id="country" name="country"
+            style="width:100%; padding:10px; margin:10px 0 20px 0; border-radius:5px; border:1px solid #ccc;">
+                <option value="">Select your country</option>
+
+                <!-- Europe -->
+                <optgroup label="Europe">
+                    <option value="ireland">Ireland</option>
+                    <option value="uk">United Kingdom</option>
+                    <option value="france">France</option>
+                    <option value="germany">Germany</option>
+                    <option value="spain">Spain</option>
+                    <option value="italy">Italy</option>
+                    <option value="portugal">Portugal</option>
+                    <option value="netherlands">Netherlands</option>
+                </optgroup>
+
+                <!-- North America -->
+                <optgroup label="North America">
+                    <option value="usa">United States</option>
+                    <option value="canada">Canada</option>
+                    <option value="mexico">Mexico</option>
+                </optgroup>
+
+                <!-- South America -->
+                <optgroup label="South America">
+                    <option value="brazil">Brazil</option>
+                    <option value="argentina">Argentina</option>
+                    <option value="colombia">Colombia</option>
+                    <option value="chile">Chile</option>
+                </optgroup>
+
+                <!-- Asia -->
+                <optgroup label="Asia">
+                    <option value="china">China</option>
+                    <option value="japan">Japan</option>
+                    <option value="india">India</option>
+                    <option value="southkorea">South Korea</option>
+                    <option value="uae">UAE</option>
+                </optgroup>
+
+                <!-- Africa -->
+                <optgroup label="Africa">
+                    <option value="southafrica">South Africa</option>
+                    <option value="nigeria">Nigeria</option>
+                    <option value="kenya">Kenya</option>
+                    <option value="egypt">Egypt</option>
+                </optgroup>
+
+                <!-- Oceania -->
+                <optgroup label="Oceania">
+                    <option value="australia">Australia</option>
+                    <option value="newzealand">New Zealand</option>
+                </optgroup>
+
+                <!-- Other -->
+                <optgroup label="Other">
+                    <option value="other">Other</option>
+                </optgroup>
+
+            </select><br>
+            <!-- Message field -->
+            <label for="message">Your Message</label><br>
+            <textarea id="message" name="message" 
+            placeholder="Enter your message" rows="5"
+            style="width:100%; padding:10px; margin:10px 0 20px 0; border-radius:5px; border:1px solid #ccc;"></textarea><br>
+
+            <!-- Submit button -->
+            <button type="submit" 
+            style="background-color:#4285F4; color:white; padding:15px 30px; border:none; border-radius:25px; font-size:16px; cursor:pointer;">
+            Send Message</button>
+
+        </form>
+    </section>
+
+
+
+    <!-- Footer - same on every page -->
+    <footer>
+        <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

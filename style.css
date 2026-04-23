@@ -1,0 +1,187 @@
+/* ==========================================
+   TaskFlow Website - Main Stylesheet
+   Author: Mateusz Paneczko
+   Date: 16 April 2026
+
+   ========================================== */
+
+/* ==========================================
+   RESET STYLES
+   Removes default browser styling so our
+   design looks the same on every browser
+   ========================================== */
+* {
+    margin: 0;        /* Removes default margin from all elements */
+    padding: 0;       /* Removes default padding from all elements */
+    box-sizing: border-box; /* Makes sizing include padding and border */
+}
+
+/* ==========================================
+   GLOBAL / BODY STYLES
+   Applied to the whole page
+   ========================================== */
+body {
+    font-family: Arial, sans-serif; /* Clean readable font for all text */
+    background-color: #EDEDED;      /* Light grey background matches app */
+    color: #333333;                 /* Dark grey text for readability */
+}
+
+/* ==========================================
+   NAVIGATION BAR
+   Fixed bar at top of every page
+   Uses blue to match the mobile app
+   ========================================== */
+nav {
+    background-color: #4285F4; /* Primary blue from TaskFlow app */
+    padding: 15px 30px;        /* Space inside the nav bar */
+    display: flex;             /* Puts logo and links side by side */
+    justify-content: space-between; /* Pushes logo left, links right */
+    align-items: center;       /* Vertically centres nav items */
+}
+
+/* Logo text in the navigation bar */
+nav .logo {
+    color: white;           /* White text stands out on blue */
+    font-size: 24px;        /* Large enough to be clearly visible */
+    font-weight: bold;      /* Bold makes it stand out as branding */
+    text-decoration: none;  /* Removes underline from logo link */
+}
+
+/* Navigation links container */
+nav ul {
+    list-style: none; /* Removes bullet points from nav list */
+    display: flex;    /* Puts links in a horizontal row */
+    gap: 20px;        /* Space between each navigation link */
+}
+
+/* Individual navigation links */
+nav ul li a {
+    color: white;           /* White links visible on blue background */
+    text-decoration: none;  /* Removes default underline */
+    font-size: 16px;        /* Readable size for navigation */
+}
+
+/* Navigation link hover effect */
+nav ul li a:hover {
+    text-decoration: underline; /* Shows underline when mouse hovers */
+}
+
+/* ==========================================
+                HERO SECTION
+   ========================================== */
+.hero {
+    background-color: #4285F4; /* Blue background matches nav and app */
+    color: white;              /* White text visible on blue */
+    text-align: center;        /* Centers all hero content */
+    padding: 80px 20px;        /* Large padding creates spacious feel */
+}
+
+/* Main heading in hero section */
+.hero h1 {
+    font-size: 48px;    /* Large size makes strong first impression */
+    margin-bottom: 20px; /* Space between heading and paragraph */
+}
+
+/* Description text in hero section */
+.hero p {
+    font-size: 18px;    /* Slightly larger than body text */
+    margin-bottom: 30px; /* Space between text and button */
+}
+
+/* ==========================================
+                    BUTTONS
+   ========================================== */
+.btn {
+    background-color: white;  /* White button stands out on blue */
+    color: #4285F4;           /* Blue text matches brand colour */
+    padding: 15px 30px;       /* Comfortable click area */
+    border-radius: 25px;      /* Rounded corners match app style */
+    text-decoration: none;    /* Removes underline from link button */
+    font-weight: bold;        /* Bold text makes button stand out */
+    font-size: 16px;          /* Readable button text size */
+}
+
+/* Button hover effect */
+.btn:hover {
+    background-color: #EDEDED; /* Slight grey on hover shows interactivity */
+}
+
+/* ==========================================
+   SECTION STYLES
+   Applied to all content sections on pages
+   Consistent padding keeps layout clean
+   ========================================== */
+section {
+    padding: 60px 30px;  /* Generous padding creates breathing room */
+    text-align: center;  /* Centers section content */
+}
+
+/* Section headings */
+section h2 {
+    font-size: 32px;     /* Prominent but smaller than hero heading */
+    margin-bottom: 20px; /* Space between heading and content */
+    color: #4285F4;      /* Blue headings maintain brand consistency */
+}
+
+/* Section paragraph text */
+section p {
+    font-size: 16px;          /* Standard readable body text size */
+    margin-bottom: 15px;      /* Space between paragraphs */
+    max-width: 700px;         /* Limits line length for readability */
+    margin-left: auto;        /* Centers the paragraph block */
+    margin-right: auto;       /* Centers the paragraph block */
+}
+
+/* ==========================================
+   CARDS
+   Used to display features and info
+   Flex layout creates responsive grid
+   ========================================== */
+
+/* Cards container - holds all cards in a row */
+.cards {
+    display: flex;          /* Puts cards side by side */
+    justify-content: center; /* Centers cards horizontally */
+    gap: 20px;              /* Space between each card */
+    flex-wrap: wrap;        /* Cards wrap to next line on small screens */
+    margin-top: 30px;       /* Space above card grid */
+}
+
+/* Individual card styling */
+.card {
+    background-color: white;              /* White cards stand out on grey */
+    border-radius: 10px;                  /* Rounded corners match app style */
+    padding: 30px;                        /* Space inside each card */
+    width: 250px;                         /* Fixed width for consistency */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* Subtle shadow adds depth */
+}
+
+/* Card heading */
+.card h3 {
+    color: #4285F4;      /* Blue heading maintains brand colour */
+    margin-bottom: 10px; /* Space between heading and text */
+    font-size: 20px;     /* Prominent card title size */
+}
+
+/* Images inside cards */
+.card img {
+    width: 100%;        /* Fills the card width */
+    max-width: 200px;   /* Stops it getting too big */
+    height: 400px;      /* Fixed height for all card images */
+    border-radius: 8px; /* Rounded corners */
+    display: block;     /* Centers properly */
+    margin: 10px auto;  /* Centers the image */
+}
+
+/* ==========================================
+   FOOTER
+   Appears at bottom of every page
+   Matches nav bar for visual consistency
+   ========================================== */
+footer {
+    background-color: #4285F4; /* Blue matches nav bar */
+    color: white;              /* White text visible on blue */
+    text-align: center;        /* Centers footer text */
+    padding: 20px;             /* Comfortable padding around text */
+    font-size: 14px;           /* Slightly smaller than body text */
+}

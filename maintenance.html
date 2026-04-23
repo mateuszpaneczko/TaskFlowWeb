@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow - Maintenance Guidelines</title>
+    <link rel="stylesheet" href="style.css">
+      <!-- Password protection script -->
+    <script>
+        // Ask for password when page loads
+        var password = prompt("Enter password to access this page:");
+
+        // If wrong password or cancelled redirect to homepage
+        if (password !== "taskflow123") {
+            alert("Incorrect password. Redirecting to homepage.");
+            window.location.href = "index.html";
+        }
+    </script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="index.html" class="logo">TaskFlow</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="features.html">Features</a></li>
+            <li><a href="howto.html">How To Use</a></li>
+            <li><a href="download.html">Download</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <div class="hero">
+        <h1>Maintenance Guidelines</h1>
+        <p>How to update and maintain the TaskFlow website</p>
+    </div>
+
+    <!-- How to update text -->
+    <section>
+        <h2>How To Update Text</h2>
+        <p>To update any text on the website follow these steps:</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Step 1</h3>
+                <p>Open VS Code and navigate to your TaskFlow folder.</p>
+            </div>
+            <div class="card">
+                <h3>Step 2</h3>
+                <p>Open the HTML file you want to edit for example index.html.</p>
+            </div>
+            <div class="card">
+                <h3>Step 3</h3>
+                <p>Find the text you want to change between the HTML tags and update it.</p>
+            </div>
+            <div class="card">
+                <h3>Step 4</h3>
+                <p>Save the file using CTRL + S and refresh your browser to see the changes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to add a page -->
+    <section>
+        <h2>How To Add A Page</h2>
+        <p>To add a new page to the website follow these steps:</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Step 1</h3>
+                <p>In VS Code right click your TaskFlow folder and create a new file.</p>
+            </div>
+            <div class="card">
+                <h3>Step 2</h3>
+                <p>Name it for example newpage.html and add the basic HTML structure.</p>
+            </div>
+            <div class="card">
+                <h3>Step 3</h3>
+                <p>Copy the nav and footer from an existing page to keep it consistent.</p>
+            </div>
+            <div class="card">
+                <h3>Step 4</h3>
+                <p>Add a link to the new page in the navigation bar of every page.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to insert an image -->
+    <section>
+        <h2>How To Insert An Image</h2>
+        <p>To add an image to any page follow these steps:</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Step 1</h3>
+                <p>Save your image into the TaskFlow folder and name it clearly.</p>
+            </div>
+            <div class="card">
+                <h3>Step 2</h3>
+                <p>Open the HTML file where you want the image to appear.</p>
+            </div>
+            <div class="card">
+                <h3>Step 3</h3>
+                <p>Add this tag where you want the image: &lt;img src="imagename.jpg" alt="description"&gt;</p>
+            </div>
+            <div class="card">
+                <h3>Step 4</h3>
+                <p>Save the file and refresh your browser to see the image.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to create a link -->
+    <section>
+        <h2>How To Create A Link</h2>
+        <p>To add a link to any page follow these steps:</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Internal Link</h3>
+                <p>To link to another page in your site use: &lt;a href="pagename.html"&gt;Link Text&lt;/a&gt;</p>
+            </div>
+            <div class="card">
+                <h3>External Link</h3>
+                <p>To link to another website use: &lt;a href="https://website.com"&gt;Link Text&lt;/a&gt;</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- How to upload updates -->
+    <section>
+        <h2>How To Upload Updates</h2>
+        <p>To upload your updated website follow these steps:</p>
+        <div class="cards">
+            <div class="card">
+                <h3>Step 1</h3>
+                <p>Make sure all your changes are saved in VS Code.</p>
+            </div>
+            <div class="card">
+                <h3>Step 2</h3>
+                <p>Open your hosting platform for example GitHub Pages or Netlify.</p>
+            </div>
+            <div class="card">
+                <h3>Step 3</h3>
+                <p>Upload your updated files to the hosting platform.</p>
+            </div>
+            <div class="card">
+                <h3>Step 4</h3>
+                <p>Wait a few minutes and refresh your live website to see the changes.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 TaskFlow. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
